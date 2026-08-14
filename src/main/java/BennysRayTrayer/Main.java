@@ -27,9 +27,6 @@ import static BennysRayTrayer.CSGMaterialBlendMode.*;
 
 public class Main {
 
-
-    //TODO: Anschauen warum Rotation bei CUT uns so "komisch" ist (also ration geht schon irgendwie aber der "inhalt" von den cut und diffs dreht sich nicht wie gewünscht
-
     public static void main(String[] args) {
         // === Fenster erstellen ===
         int resX = 1024;
